@@ -1,0 +1,27 @@
+Algorithm Implementation Assignment Rubric
+
+1. Algorithm Implementation (30 points)
+   - Correct implementation of the sorting algorithm
+   - Code is functional and handles edge cases
+   - Expected: code, function, implementation
+
+2. Testing (25 points)
+   - Unit tests are present and comprehensive
+   - Tests cover edge cases
+   - Expected: test, unit test, test case
+
+3. Documentation (20 points)
+   - README file is present and clear
+   - Code includes comments and docstrings
+   - Expected: documentation, comment, readme
+
+4. Complexity Analysis (15 points)
+   - Time and space complexity are analyzed
+   - Analysis is correct and well-explained
+   - Expected: complexity, analysis, O(n)
+
+5. Code Quality (10 points)
+   - Code follows best practices
+   - Code is readable and well-structured
+   - Expected: quality, structure, readable
+

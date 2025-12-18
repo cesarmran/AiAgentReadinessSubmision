@@ -1,0 +1,38 @@
+# Configuration file for class-specific submission requirements
+# This file can be customized per class/project
+
+# Required file patterns (regex)
+required_files:
+  - "README.md"
+  - "requirements.txt"
+  # - "src/.*\\.py"
+
+# Required directory structure
+required_directories:
+  # - "src"
+  # - "tests"
+
+# File naming conventions
+naming_conventions:
+  # - "Files should use snake_case"
+  # - "Test files should start with test_"
+
+# Minimum requirements
+minimums:
+  code_files: 1
+  documentation_files: 1
+  # total_lines: 100
+
+# Maximum limits
+maximums:
+  # file_size_mb: 10
+
+# Ignore patterns (files/directories to skip)
+ignore_patterns:
+  - ".git"
+  - "__pycache__"
+  - ".venv"
+  - "venv"
+  - "node_modules"
+  - ".idea"
+

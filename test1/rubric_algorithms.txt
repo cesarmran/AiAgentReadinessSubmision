@@ -1,0 +1,15 @@
+1. Algorithm Implementation (40 points)
+The algorithm must be correctly implemented and efficient.
+Expected: code, function, algorithm, complexity
+
+2. Correctness and Edge Cases (25 points)
+The solution should handle edge cases correctly.
+Expected: test, edge case, validation
+
+3. Documentation (20 points)
+The project must include clear documentation.
+Expected: readme, explanation, comments
+
+4. Code Quality (15 points)
+Code should be clean and readable.
+Expected: comments, structure, naming

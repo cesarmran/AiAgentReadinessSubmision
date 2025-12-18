@@ -1,0 +1,15 @@
+1. Data Processing (30 points)
+Data must be cleaned and prepared correctly.
+Expected: preprocessing, pandas, cleaning
+
+2. Model Implementation (35 points)
+A machine learning model must be implemented.
+Expected: model, training, prediction
+
+3. Evaluation (20 points)
+Model performance must be evaluated.
+Expected: accuracy, metric, evaluation
+
+4. Report (15 points)
+A written report explaining the approach.
+Expected: report, analysis, explanation
